@@ -1,0 +1,5 @@
+Package {
+    name: "eza_blood"
+    version: "0.1.0"
+    entry: "eza_blood.main"
+}
